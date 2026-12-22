@@ -1,0 +1,8 @@
+Project Name: Modify
+This web application sees your face, capture your face expression weather its happy, sad, or excited. Than suggest you the Music according to your face expression.
+
+The approach we use is Google’s MediaPipe Face Landmarker,
+
+
+
+

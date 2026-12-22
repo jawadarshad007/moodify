@@ -1,0 +1,73 @@
+
+.face-expression {
+  max-width: 700px;
+  margin: 30px auto;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+
+  h1,
+  h2 {
+    text-align: center;
+    color: black;
+  }
+
+  .camera-container {
+    width: 100%;
+    margin-top: 20px;
+    overflow: hidden;
+    border-radius: 12px;
+    background: #111;
+
+    video {
+      display: block;
+      width: 100%;
+      transform: scaleX(-1);
+    }
+  }
+
+  .expression-result {
+    margin: 25px 0;
+    padding: 20px;
+    text-align: center;
+    border-radius: 12px;
+    background: #f1f5f9;
+
+    h1 {
+      font-size: 32px;
+    }
+  }
+
+  .blendshape-container {
+    margin-top: 25px;
+
+    .score-item {
+      margin: 15px 0;
+
+      .score-heading {
+        display: flex;
+        justify-content: space-between;
+        margin-bottom: 6px;
+        font-size: 13px;
+      }
+
+      .progress-bar {
+        height: 8px;
+        overflow: hidden;
+        border-radius: 10px;
+        background: #e2e8f0;
+
+        .progress-fill {
+          height: 100%;
+          border-radius: 10px;
+          background: #16a34a;
+          transition: width 0.2s ease;
+        }
+      }
+    }
+  }
+
+  .error {
+    color: red;
+    text-align: center;
+  }
+}
