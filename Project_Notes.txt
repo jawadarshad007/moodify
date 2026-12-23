@@ -7,3 +7,11 @@ The approach we use is Google’s MediaPipe Face Landmarker,
 
 --Black Box Programming
 Is ma hme bs itna pata hota ha ka function kr kaya raha ha, but kase kr raha ha ya nai pata hota.
+
+
+
+
+--Token Blacklisting    
+Jab bhi user server sa logout ki request krta ha, to token bhi request ka sath jaatn hn, server logout ka lia is tokens ko client side sa remove kr deeta ha, and maintain token in BlackList.
+
+is ka faida ya ha ka agr ap ka logout ka bad koi hacker agr ap ka token sa request kre ga server sa , to server check kre ga ka ya token to maare BlackList ma samil ha , to isko 401 status code behje ga.
