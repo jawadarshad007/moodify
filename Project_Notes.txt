@@ -5,4 +5,5 @@ The approach we use is Google’s MediaPipe Face Landmarker,
 
 
 
-
+--Black Box Programming
+Is ma hme bs itna pata hota ha ka function kr kaya raha ha, but kase kr raha ha ya nai pata hota.
