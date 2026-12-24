@@ -2,6 +2,7 @@ const userModel = require("../models/user.model")
 const bcrypt = require("bcryptjs")
 const jwt = require("jsonwebtoken")
 const blacklistModel = require("../models/blacklist.model")
+const redis = require("../config/cache")
 
 
 async function registerUser(req, res) {
@@ -127,20 +128,22 @@ async function logoutUser(req, res){
     res.clearCookie("token") // remove the token from the client side
     // ab hme is remove token ko blacklist krna parhe ga, abi ka lia hm mongodb ka use kr rahn hn, pahle iska model create krn gyn, than is token ko is ma create kr dhn gyn
 
+    
+
     // await blacklistModel.create({
     //     token
-    // 
+    // })
 
-    await blacklistModel.create({
-        token
-    })
+
+    // Redis store data in key-value pair.
+    // here token is key and Date.now() is value
+    await redis.set(token, Date.now().toString())
+
+
 
     res.status(201).json({
         message: "Logout successfully"
     })
-
-
-
 
 
 }

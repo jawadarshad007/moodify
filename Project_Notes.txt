@@ -15,3 +15,32 @@ Is ma hme bs itna pata hota ha ka function kr kaya raha ha, but kase kr raha ha 
 Jab bhi user server sa logout ki request krta ha, to token bhi request ka sath jaatn hn, server logout ka lia is tokens ko client side sa remove kr deeta ha, and maintain token in BlackList.
 
 is ka faida ya ha ka agr ap ka logout ka bad koi hacker agr ap ka token sa request kre ga server sa , to server check kre ga ka ya token to maare BlackList ma samil ha , to isko 401 status code behje ga.
+
+is ki actual implementation hm Redis ki help sa krte hn, because iska throughput kafi zadia hota ha.
+
+--Throughput 
+How much operation a database can handle in a given amount of time(per second).
+usually measured in Queries per second = Number of queries processed per second 
+
+Mongodb throughput (average)
+Reads =  20,000 - 50,000 operations per second
+writes = 5,000 - 20,000 operations per second
+
+Redis throughput (average)
+100,000 - 10,00,000 operations per second
+
+
+Issa Redis ki importance saaf saaf mahlom hote ha, lakin hm Redis ko as a Primary database use nai krte.Because it has mainly 2 Reasons
+i)Too Costly-Ya ap ki RAM ko use krta ha because RAM ki read/write speed bth fast hote ha and RAM is too costly as compared to SSD
+ii)Isma app query nai kr skate like Mongodb because iska structure key-value pair ma hota ha orr value string type ma hote ha 
+
+To hm Redis ka use sirf frequent operations ka lia krte hn like user kn tha kis na request ki thi.
+like auth wala middleware post si APIS ka sath connect hota ha, too iss sa bth zadia request database ma jatn hn 
+
+// get from redis website
+host = argent-ear-mercurial-45777.db.redis.io
+port = 13978
+password = PyrbM2mXPdn7jDXJu0czzsrbrz2UJu8w
+
+we need package npm i ioredis to connect our server with Redis
+Redis store data in key-value pair.
