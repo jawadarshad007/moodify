@@ -1,7 +1,7 @@
 const mongoose = require("mongoose");
 
 const userSchema = new mongoose.Schema({
-    user: {
+    username: {
         type: String,
         required: [true, "Username is required"],
         unique: [true, "Username must be unique"]
@@ -14,7 +14,8 @@ const userSchema = new mongoose.Schema({
     },
     password: {
         type: String,
-        required: [true, "Password is required"]
+        required: [true, "Password is required"],
+        select: false // this mean ab byDefault ab jab bhi user ka data read ho ga , to password kabi bhi read nai ho ga
 
     }
 })
@@ -23,6 +24,6 @@ const userSchema = new mongoose.Schema({
 const userModel = mongoose.model("users", userSchema )
 module.exports = userModel; 
 
-
-// userSchema.pre()
-// userSchema.post()
+// Task
+// userSchema.pre("save", function(next) {})
+// userSchema.post("save", function(next) {})
