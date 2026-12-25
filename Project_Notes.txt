@@ -35,7 +35,7 @@ i)Too Costly-Ya ap ki RAM ko use krta ha because RAM ki read/write speed bth fas
 ii)Isma app query nai kr skate like Mongodb because iska structure key-value pair ma hota ha orr value string type ma hote ha 
 
 To hm Redis ka use sirf frequent operations ka lia krte hn like user kn tha kis na request ki thi.
-like auth wala middleware post si APIS ka sath connect hota ha, too iss sa bth zadia request database ma jatn hn 
+like auth wala middleware bth si APIS ka sath connect hota ha, too iss sa bth zadia request database ma jatn hn 
 
 // get from redis website
 host = argent-ear-mercurial-45777.db.redis.io
