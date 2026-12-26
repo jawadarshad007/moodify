@@ -2,7 +2,7 @@ import React from 'react'
 import { useAuth } from '../hooks/useAuth'
 import { Navigate, useNavigate } from 'react-router'
 
-const Protected = () => {
+const Protected = ({children}) => {
 
     const {user, loading } = useAuth()
 
@@ -18,7 +18,7 @@ const Protected = () => {
     }
 
   return (
-    <h1>Home Page</h1>
+    children
   )
 }
 
