@@ -44,3 +44,17 @@ password = PyrbM2mXPdn7jDXJu0czzsrbrz2UJu8w
 
 we need package npm i ioredis to connect our server with Redis
 Redis store data in key-value pair.
+
+
+
+
+
+
+Ab is projects ka lia jo hame songs chaiya hn gyn, wo song ki aik file ho gyi and isko hm server pr nai rkahn gyn, ksis storage provider par rakhn gyn like imageKit.
+This is 3rd party service 
+
+
+jab bhi frontend sa koi file ate ha, to express server isko directly read nai kr pata, iska lia hme aik package ki need hote ha, name = Multer
+
+Aik song ka audio ka sath kafi cheezan hote hn, like poster, artisit name , duaration etc, but directly inko read nai kia jata is ka lia hme aik package ki need hote ha , npm i node-id3
+is package ki help jo song ki file haamra server recive kr raha ha, iski tamam detail read kr skahte h.
