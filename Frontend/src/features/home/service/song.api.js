@@ -8,7 +8,7 @@ const api = axios.create({
 
 export async function getSong({mood}) {
 
-    const responce = await api.get("?mood=" + mood)
+    const responce = await api.get("?mood=" + mood) 
     return responce.data
     
 }

@@ -27,9 +27,15 @@ export const useAuth =  ()=> {
 
     async function handleGetMe() {
         setLoading(true)
-        const data = await getMe()
+        try{
+             const data = await getMe()
         setUser(data.user)
-        setLoading(false)
+        }
+        finally{
+            setLoading(false)
+        }
+       
+        
     }
 
     async function handleLogout() {
